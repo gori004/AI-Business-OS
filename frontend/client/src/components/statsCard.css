@@ -1,0 +1,53 @@
+.stats-card{
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+background:#111827;
+
+padding:28px;
+
+border-radius:20px;
+
+border:1px solid #1e293b;
+
+transition:.35s;
+
+cursor:pointer;
+
+}
+
+.stats-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 15px 40px rgba(0,0,0,.4);
+
+}
+
+.stats-circle{
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+}
+
+.stats-card h3{
+
+font-size:28px;
+
+margin-bottom:8px;
+
+}
+
+.stats-card p{
+
+color:#94a3b8;
+
+}
